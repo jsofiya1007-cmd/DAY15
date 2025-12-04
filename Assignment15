@@ -1,0 +1,38 @@
+Navigate to the site https://www.hyrtutorials.com/p/basic-controls.html and Register after filling all the required details.
+package selepractise;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Webelements {
+	
+
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+	String url="https://www.hyrtutorials.com/p/basic-controls.html";
+	WebDriver driver = new ChromeDriver();
+	driver.get(url);
+	WebElement Firstname=driver.findElement(By.id("firstName"));
+	Firstname.sendKeys("Maria");
+   WebElement lastName= driver.findElement (By.id("lastName"));
+    lastName.sendKeys("sofiya");
+    WebElement Gender= driver.findElement(By.id("femalerb"));
+    Gender.click();
+    WebElement Language=driver.findElement(By.id("englishchbx"));
+    Language.click();
+    WebElement Email=driver.findElement(By.id("email"));
+    Email.sendKeys("j.sofiya1007@gmail.com");
+    WebElement Password=driver.findElement(By.id("password"));
+    Password.sendKeys("123456So");
+    WebElement Register=driver.findElement(By.id("registerbtn"));
+    Register.click();
+    //WebElement Clear=driver.findElement(By.id("clearbtn"));
+    //Clear.click();
+    
+    
+   
+    
